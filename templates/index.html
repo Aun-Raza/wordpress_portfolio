@@ -1,3 +1,5 @@
+<!-- wp:template-part {"slug":"header","theme":"portfolio","area":"uncategorized"} /-->
+
 <!-- wp:portfolio/hero {"imgID":0,"imgURL":"/wp-content/themes/portfolio/images/profile.jpg"} -->
 <!-- wp:portfolio/hero-font {"text":"My name is"} -->
 <span class="hero__title-line">My name is</span>
@@ -167,3 +169,50 @@
   <!-- wp:portfolio/credentials {"rows":[{"jobTitle":"College","fullTime":"Full Time","name":"Software Enginnering","location":"Toronto, Canada","duration":"Sep 2021 - Dec 2021"}],"align":"wide"} /-->
 </div>
 <!-- /wp:group -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group">
+  <!-- wp:columns {"align":"wide"} -->
+  <div class="wp-block-columns alignwide">
+    <!-- wp:column {"width":"66.66%"} -->
+    <div class="wp-block-column" style="flex-basis: 66.66%">
+      <!-- wp:heading {"className":"mobile-align-text-center"} -->
+      <h2 class="wp-block-heading mobile-align-text-center">Contact Form</h2>
+      <!-- /wp:heading -->
+    </div>
+    <!-- /wp:column -->
+
+    <!-- wp:column {"width":"33.33%"} -->
+    <div class="wp-block-column" style="flex-basis: 33.33%"></div>
+    <!-- /wp:column -->
+  </div>
+  <!-- /wp:columns -->
+
+  <!-- wp:columns {"align":"wide","className":"reverse-on-mobile"} -->
+  <div class="wp-block-columns alignwide reverse-on-mobile">
+    <!-- wp:column -->
+    <div class="wp-block-column">
+      <!-- wp:html -->
+      <div
+        id="portfolio-map"
+        style="width: 100%; height: 400px; background-color: #eee"
+      ></div>
+      <!-- /wp:html -->
+    </div>
+    <!-- /wp:column -->
+
+    <!-- wp:column -->
+    <div class="wp-block-column">
+      <!-- wp:contact-form-7/contact-form-selector {"id":184,"hash":"5d5a90c","title":"Contact form 1"} -->
+      <div class="wp-block-contact-form-7-contact-form-selector">
+        [contact-form-7 id="5d5a90c" title="Contact form 1"]
+      </div>
+      <!-- /wp:contact-form-7/contact-form-selector -->
+    </div>
+    <!-- /wp:column -->
+  </div>
+  <!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","theme":"portfolio","area":"uncategorized"} /-->
