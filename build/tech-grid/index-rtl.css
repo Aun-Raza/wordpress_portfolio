@@ -1,0 +1,66 @@
+/*!*************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/tech-grid/index.scss ***!
+  \*************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+.tech-grid-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  /* Desktop Override: More spacing between items */
+}
+@media (min-width: 768px) {
+  .tech-grid-wrapper {
+    gap: 3rem;
+  }
+}
+.tech-grid-wrapper .block-editor-block-list__layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--wp--preset--spacing--medium, 2rem);
+}
+@media (min-width: 768px) {
+  .tech-grid-wrapper .block-editor-block-list__layout {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .tech-grid-wrapper .block-editor-block-list__layout {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.tech-grid-wrapper {
+  /* 2. Command the SVG to aggressively expand */
+}
+.tech-grid-wrapper img {
+  /* Override the 32px HTML attribute and stretch it! */
+  width: 100%;
+  height: auto;
+  /* The Ceiling for Mobile: Smaller so they don't cramp the screen */
+  max-width: 65px;
+  max-height: 65px;
+  /* Ensure the math-based image scales without distortion */
+  -o-object-fit: contain;
+     object-fit: contain;
+  /* 👇 Desktop layout and default state for hover */
+}
+@media (min-width: 768px) {
+  .tech-grid-wrapper img {
+    max-width: 100px; /* Return to your original larger size */
+    max-height: 100px;
+    filter: grayscale(10%);
+    opacity: 0.7;
+    transition: all 0.3s ease;
+  }
+}
+.tech-grid-wrapper {
+  /* 👇 THE BONUS HOVER EFFECT */
+}
+@media (min-width: 768px) {
+  .tech-grid-wrapper img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+    transform: scale(1.1); /* Adds a slight "pop" effect */
+  }
+}

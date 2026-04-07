@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "portfolio/hero-font",
+  "title": "Hero Font",
+  "supports": {
+    "align": ["full"]
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./index.css",
+  "attributes": {
+    "text": { "type": "string" },
+    "isHighlighted": { "type": "boolean", "default": false }
+  }
+}

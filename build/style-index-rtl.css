@@ -1,0 +1,144 @@
+/*!***************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./css/style.scss ***!
+  \***************************************************************************************************************************************************************************************************************************************/
+.custom-main-nav {
+  margin-top: 0 !important;
+  margin-bottom: 5rem !important;
+}
+@media (max-width: 768px) {
+  .custom-main-nav {
+    margin-bottom: 0rem !important;
+  }
+}
+.custom-main-nav * {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+.custom-main-nav .wp-block-navigation li {
+  padding: 10px;
+}
+.portfolio-contact-form {
+  width: 100%;
+}
+.portfolio-contact-form .form-row {
+  display: flex;
+  gap: 1rem;
+}
+.portfolio-contact-form .form-row .form-group {
+  flex: 1;
+  margin-bottom: 0;
+}
+@media (max-width: 768px) {
+  .portfolio-contact-form .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+.portfolio-contact-form .form-group label {
+  display: block;
+  font-weight: 500;
+  color: var(--wp--preset--color--dark-content);
+  margin-bottom: 0.35rem; /* Pulls the label down closer to the input box */
+}
+.portfolio-contact-form .form-group p {
+  line-height: 1.25rem;
+  margin: 0 0 1.5rem 0; /* Controls the invisible CF7 spacing on desktop */
+}
+@media (max-width: 768px) {
+  .portfolio-contact-form .form-group p {
+    line-height: 0.75rem;
+    margin: 0 0 1rem 0; /* Tightens the gap between form groups specifically for mobile */
+  }
+}
+.portfolio-contact-form .form-group input[type=text],
+.portfolio-contact-form .form-group input[type=email],
+.portfolio-contact-form .form-group textarea {
+  font-family: var(--wp--preset--font-family--dm-sans);
+  box-sizing: border-box;
+  width: 100%;
+  background-color: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+.portfolio-contact-form .form-group input[type=text]::-moz-placeholder, .portfolio-contact-form .form-group input[type=email]::-moz-placeholder, .portfolio-contact-form .form-group textarea::-moz-placeholder {
+  color: #9ca3af;
+}
+.portfolio-contact-form .form-group input[type=text]::placeholder,
+.portfolio-contact-form .form-group input[type=email]::placeholder,
+.portfolio-contact-form .form-group textarea::placeholder {
+  color: #9ca3af;
+}
+.portfolio-contact-form .form-group input[type=text]:focus,
+.portfolio-contact-form .form-group input[type=email]:focus,
+.portfolio-contact-form .form-group textarea:focus {
+  outline: none;
+  background-color: #ffffff;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+.portfolio-contact-form .form-group textarea {
+  resize: vertical;
+}
+.portfolio-contact-form .submit-btn {
+  width: 100%;
+  background-color: #3b82f6;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+  margin-top: 1rem;
+}
+.portfolio-contact-form .submit-btn:hover {
+  background-color: #2563eb;
+}
+.portfolio-contact-form .submit-btn:active {
+  transform: scale(0.98);
+}
+.portfolio-contact-form .ajax-loader {
+  display: none !important;
+}
+@media (max-width: 781px) {
+  .wp-block-columns.reverse-on-mobile {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+}
+@media (max-width: 781px) {
+  .mobile-justify-center {
+    justify-content: center;
+  }
+}
+@media (max-width: 781px) {
+  .mobile-align-text-center {
+    text-align: center;
+  }
+}
+@media (max-width: 781px) {
+  .wp-block-group.mobile-flex-column {
+    flex-direction: column;
+  }
+}
+@media (max-width: 781px) {
+  .mobile-hidden {
+    display: none !important;
+  }
+}
+.mobile-active {
+  display: none !important;
+}
+@media (max-width: 781px) {
+  .mobile-active {
+    display: flex !important;
+  }
+}
+.no-block-spacing {
+  margin-top: 0rem;
+  margin-bottom: 0rem;
+}

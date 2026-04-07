@@ -1,0 +1,12 @@
+.hero__title-line {
+  display: block;
+}
+
+.hero__title-highlight {
+  display: inline-block;
+  background-image: var(--wp--preset--gradient--gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 700;
+}

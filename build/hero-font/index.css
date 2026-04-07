@@ -1,0 +1,17 @@
+/*!*************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/hero-font/index.scss ***!
+  \*************************************************************************************************************************************************************************************************************************************************/
+.hero__title-line {
+  display: block;
+}
+
+.hero__title-highlight {
+  display: inline-block;
+  background-image: var(--wp--preset--gradient--gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 700;
+}
+
+/*# sourceMappingURL=index.css.map*/

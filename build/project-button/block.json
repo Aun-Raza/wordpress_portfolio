@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "portfolio/project-button",
+  "title": "Project Button Font",
+  "supports": {
+    "align": [
+      "full"
+    ]
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./index.css",
+  "attributes": {
+    "text": {
+      "type": "string",
+      "default": "Button"
+    },
+    "linkObject": {
+      "type": "object",
+      "default": {
+        "url": ""
+      }
+    },
+    "svgId": {
+      "type": "number"
+    },
+    "svgUrl": {
+      "type": "string"
+    }
+  }
+}

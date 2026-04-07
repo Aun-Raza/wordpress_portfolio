@@ -1,0 +1,101 @@
+.portfolio-contact-form {
+  width: 100%;
+
+  // Flexbox grid for Name and Email to sit side-by-side
+  .form-row {
+    display: flex;
+    gap: 1rem;
+
+    .form-group {
+      flex: 1; // Makes both inputs take up exactly 50% width
+      margin-bottom: 0;
+    }
+
+    // Stack them on top of each other on mobile screens
+    @media (max-width: 768px) {
+      flex-direction: column;
+      gap: 0;
+    }
+  }
+
+  .form-group {
+    label {
+      display: block;
+      font-weight: 500;
+      color: var(--wp--preset--color--dark-content);
+      margin-bottom: 0.35rem; /* Pulls the label down closer to the input box */
+    }
+
+    p {
+      line-height: 1.25rem;
+      margin: 0 0 1.5rem 0; /* Controls the invisible CF7 spacing on desktop */
+    }
+
+    @media (max-width: 768px) {
+      p {
+        line-height: 0.75rem;
+        margin: 0 0 1rem 0; /* Tightens the gap between form groups specifically for mobile */
+      }
+    }
+
+    // Style the actual input boxes and text area
+    input[type='text'],
+    input[type='email'],
+    textarea {
+      font-family: var(--wp--preset--font-family--dm-sans);
+      box-sizing: border-box;
+      width: 100%;
+      background-color: #f9fafb; // Slightly lighter gray to contrast the border
+      border: 1px solid #d1d5db; // Adds the crisp mobile-friendly border
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+
+      &::placeholder {
+        color: #9ca3af;
+      }
+
+      &:focus {
+        outline: none;
+        background-color: #ffffff; // Turns pure white when typing
+        border-color: #3b82f6; // Border turns blue to match your submit button
+        box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1); // Adds a soft blue glow
+      }
+    }
+
+    textarea {
+      resize: vertical; // Allows user to pull the box down, but not sideways
+    }
+  }
+
+  // The massive blue send button
+  .submit-btn {
+    width: 100%;
+    background-color: #3b82f6; // Bright primary blue
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      background-color 0.3s ease,
+      transform 0.1s ease;
+    margin-top: 1rem;
+
+    &:hover {
+      background-color: #2563eb; // Darkens slightly on hover
+    }
+
+    &:active {
+      transform: scale(0.98); // Tiny "click" animation
+    }
+  }
+
+  // Hide the annoying CF7 loader gif
+  .ajax-loader {
+    display: none !important;
+  }
+}

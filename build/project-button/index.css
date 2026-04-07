@@ -1,0 +1,25 @@
+/*!******************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/project-button/index.scss ***!
+  \******************************************************************************************************************************************************************************************************************************************************/
+.project-card__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: #0f0f10;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+.project-card__button svg,
+.project-card__button img {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+}
+.project-card__button:hover,
+.project-card__button:focus {
+  color: #0f0f10;
+}
+
+/*# sourceMappingURL=index.css.map*/

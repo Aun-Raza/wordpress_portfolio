@@ -1,0 +1,49 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "portfolio/project-card",
+  "title": "Project Card",
+  "parent": [
+    "portfolio/project-grid"
+  ],
+  "supports": {
+    "align": [
+      "full"
+    ]
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./index.css",
+  "render": "file:./render.php",
+  "attributes": {
+    "imgID": {
+      "type": "number"
+    },
+    "imgURL": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string",
+      "default": "Project Title goes here"
+    },
+    "description": {
+      "type": "string",
+      "default": "This is sample project description lorem ipsum generator for dummy content."
+    },
+    "tech": {
+      "type": "string",
+      "default": "HTML, JavaScript, SASS, React"
+    },
+    "githubLinkObject": {
+      "type": "object",
+      "default": {
+        "url": ""
+      }
+    },
+    "liveLinkObject": {
+      "type": "object",
+      "default": {
+        "url": ""
+      }
+    }
+  }
+}

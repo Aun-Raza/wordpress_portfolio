@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "portfolio/project-grid",
+  "title": "Project Grid",
+  "supports": {
+    "align": [
+      "full",
+      "wide"
+    ]
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./index.css"
+}

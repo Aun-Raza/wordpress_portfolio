@@ -1,0 +1,21 @@
+.custom-main-nav {
+  // 1. Strip margins from the main wrapper itself
+  margin-top: 0 !important;
+  margin-bottom: 5rem !important;
+
+  @media (max-width: 768px) {
+    margin-bottom: 0rem !important;
+  }
+
+  // 2. The universal selector (*) strips margins from ALL nested children
+  * {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+  }
+
+  .wp-block-navigation {
+    li {
+      padding: 10px;
+    }
+  }
+}

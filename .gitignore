@@ -1,0 +1,14 @@
+# WordPress Core Config (Only needed if doing a Full-Site Repo)
+wp-config.php
+
+# Node & Build Modules (CRITICAL for your setup)
+node_modules/
+package-lock.json
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# LocalWP/Environment specific
+.idea/
+.vscode/
