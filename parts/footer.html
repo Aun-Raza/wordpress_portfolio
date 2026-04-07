@@ -1,30 +1,23 @@
-<!-- wp:group {"metadata":{"categories":["footer","wireframe"],"patternName":"core/footer-with-navigation-and-credit-line","name":"Footer with navigation and credit line"},"align":"full","className":"has-background-color","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|30","bottom":"var:preset|spacing|40","left":"var:preset|spacing|30"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
-<div
-  class="wp-block-group alignfull has-background-color"
-  style="
-    margin-top: 0;
-    margin-bottom: 0;
-    padding-top: var(--wp--preset--spacing--40);
-    padding-right: var(--wp--preset--spacing--30);
-    padding-bottom: var(--wp--preset--spacing--40);
-    padding-left: var(--wp--preset--spacing--30);
-  "
->
-  <!-- wp:group {"align":"wide","layout":{"type":"flex","justifyContent":"space-between","flexWrap":"wrap"}} -->
-  <div class="wp-block-group alignwide">
-    <!-- wp:group {"layout":{"type":"flex"}} -->
-    <div class="wp-block-group">
-      <!-- wp:navigation {"ref":149,"fontSize":"small","layout":{"type":"flex","setCascadingProperties":true,"justifyContent":"left"}} /-->
-    </div>
-    <!-- /wp:group -->
+<!-- wp:group {"metadata":{"categories":["footer","wireframe"],"patternName":"core/footer-with-navigation-and-credit-line","name":"Footer with navigation and credit line"},"align":"full","className":"custom-main-nav","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|30","bottom":"var:preset|spacing|40","left":"var:preset|spacing|30"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull custom-main-nav" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--30)"><!-- wp:group {"align":"wide","className":"mobile-flex-column","layout":{"type":"flex","justifyContent":"space-between","flexWrap":"wrap"}} -->
+<div class="wp-block-group alignwide mobile-flex-column"><!-- wp:group {"layout":{"type":"flex"}} -->
+<div class="wp-block-group"><!-- wp:navigation {"ref":196,"textColor":"dark-content","overlayMenu":"never","icon":"menu","fontSize":"menu-size","fontFamily":"DmSans","layout":{"type":"flex","setCascadingProperties":true,"justifyContent":"center"}} /--></div>
+<!-- /wp:group -->
 
-    <!-- wp:paragraph {"fontSize":"small"} -->
-    <p class="has-small-font-size">
-      Proudly powered by
-      <a rel="nofollow" href="https://wordpress.org">WordPress</a>
-    </p>
-    <!-- /wp:paragraph -->
-  </div>
-  <!-- /wp:group -->
-</div>
+<!-- wp:social-links {"className":"mobile-hidden"} -->
+<ul class="wp-block-social-links mobile-hidden"><!-- wp:social-link {"url":"https://github.com/Aun-Raza","service":"github"} /-->
+
+<!-- wp:social-link {"url":"http://linkedin.com/in/aun\u002d\u002draza/","service":"linkedin"} /--></ul>
+<!-- /wp:social-links -->
+
+<!-- wp:paragraph {"className":"mobile-align-text-center","fontSize":"small"} -->
+<p class="mobile-align-text-center has-small-font-size">Proudly powered by <a href="https://wordpress.org" rel="nofollow">WordPress</a>.<br>Designed by <strong>Pavan MG</strong>, Built by <strong>Aun Raza</strong>.<br>©2026 <strong>Aun Raza</strong>. All Rights Reserved.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:social-links {"className":"mobile-active"} -->
+<ul class="wp-block-social-links mobile-active"><!-- wp:social-link {"url":"https://github.com/Aun-Raza","service":"github"} /-->
+
+<!-- wp:social-link {"url":"http://linkedin.com/in/aun\u002d\u002draza/","service":"linkedin"} /--></ul>
+<!-- /wp:social-links --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group -->
