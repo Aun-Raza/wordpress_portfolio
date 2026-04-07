@@ -5,7 +5,7 @@
       "contentSize": "840px",
       "wideSize": "1100px"
     },
-    "spacings": {
+    "spacing": {
       "blockGap": true,
       "margin": true,
       "padding": true,
@@ -152,6 +152,10 @@
     },
     "color": {
       "text": "var(--wp--preset--color--dark-content)"
+    },
+    "padding": {
+      "right": "1.5rem",
+      "left": "1.5rem"
     },
     "blocks": {
       "core/paragraph": {
