@@ -7,7 +7,7 @@
  * @return string
  */
 
-  $hero_image_url = "http://portfolio-wordpress.local/wp-content/uploads/2026/03/reagan.jpg";
+  $hero_image_url = get_theme_file_uri("/images/profile.jpg");
   if ($attributes["imgURL"]) {
     $hero_image_url = $attributes["imgURL"];
   }
@@ -26,7 +26,7 @@
 				<div class="hero__avatar-inner">
           <img
 						src="<?php echo esc_url( $hero_image_url ); ?>"
-						alt="<?php esc_attr_e( 'Portrait of Pavan MG', 'portfolio' ); ?>"
+						alt="<?php esc_attr_e( 'Portrait of Profile', 'portfolio' ); ?>"
 						class="hero__avatar"
 					/>
 				</div>
